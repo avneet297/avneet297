@@ -11,7 +11,6 @@ Currently, I'm a **Tech Lead at H&R Block Canada**, where I work on Canada's onl
 ## 🚀 About Me
 
 - 💼 Senior Java Developer & Tech Lead
-- 🇨🇦 Based in Canada
 - ☁️ Passionate about Cloud, Microservices & Distributed Systems
 - 🤖 Exploring AI, LLMs & Generative AI
 - 🌱 Always learning new technologies
