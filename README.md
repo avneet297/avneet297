@@ -18,16 +18,6 @@ Currently, I'm a **Tech Lead at H&R Block Canada**, where I work on Canada's onl
 
 ---
 
-## 💡Why hire me (what will you get?)
-
-- ✅ Faster time-to-market → I deliver production-ready APIs, admin panels and integrations so you can start generating value sooner.
-- ✅ Less risk, more reliability → solid architecture, clean code, and production-hardened practices.
-- ✅ Real business integrations → payments, digital signing (Digio), PDF workflows (iText), analytics & notifications.
-- ✅ Maintainable systems → I write code your team can extend, not hacky quick fixes you’ll regret.
-- ✅ Focus on ROI → features prioritized by impact, so every sprint moves business metrics.
-
----
-
 ## 💼 Professional Experience
 
 ### H&R Block, Canada (Oct 2020 - Present)
